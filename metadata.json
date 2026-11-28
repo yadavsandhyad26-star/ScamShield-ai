@@ -1,0 +1,6 @@
+{
+  "name": "ScamShield AI",
+  "description": "Your Career Deserves a Safe Start. AI-powered platform to detect fraudulent job offers, fake internships, recruitment scams, and employment phishing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
